@@ -1,4 +1,6 @@
-&fras "input"
+~ "git: github.com/amatgil/steal-gift" ~ AoCGet
+
+AoCGet 2026 1
+
 ⊜⋕⊸≠@\n
-⊕⊃⧻⊢⊸⊛
-∩⌟(/×↙3⊏)⊃⍏⍖
+/×↙₃⊏⍖°▽⍆
