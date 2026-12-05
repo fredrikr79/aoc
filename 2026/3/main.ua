@@ -5,9 +5,14 @@
 Parse ← ⊜(=@#)⊸≠@\n
 
 I ← ×÷₂¬C₂-₁
-Solve ← (
-  ⊃(≡I⇡₂⧻|⬚0↻°⊡)
+J ← ⍥⊸(+A₂)-₁⟜I
+
+Solve! ← (
+  ⊃(/◇⊂⍚^⇡₂⧻|⬚0↻°⊡)
   ⧻⊚⊞(/+=₄/+⊡)
 )
 
-Solve Parse AoCGet 2026 3
+AoCGet 2026 3
+Parse
+⊃($sol₁ Solve!I
+| $sol₂ Solve!J)
