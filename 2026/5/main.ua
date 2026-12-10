@@ -1,6 +1,8 @@
 # Experimental!
 ~ "gh:amatgil/steal-gift" ~ AoCGet
 
+Input ← AoCGet 2026 5
+
 C ← ⍡(
   ∘ ⍩°$"id"
 | ⍥⋅"0"=₀⊸⧻↘¯1 ⍩°$"[bksp]"
@@ -13,6 +15,7 @@ C ← ⍡(
 
 C′ ← memo(⨬₂>₄⊸⧻⊸C)
 
-A ← ⊜□⊸≠@ AoCGet 2026 5
+A ← ⊜□⊸≠@\s Input
 
-/+⋕ ⍥(◴♭⊞⍜∩°□C′A)∞{"0"}
+$part₁ /+⋕◴⍚(∧◇C⊙"0")⧅≠3▽3⊂□"id"A
+$part₂ /+⋕ ⍥(◴♭⊞⍜∩°□C′A)∞{"0"}
