@@ -1,0 +1,19 @@
+~ "gh:amatgil/steal-gift" ~ AoCGet
+
+AoCGet 2026 11
+
+Op‼ ← ⨬₂⊙⊸^0⊃(¬⋅^1|⊙⋅∘)∩⋕
+
+⊜□⊸≠@\n
+∧◇⍡(
+  ⍩°$"acc = acc + _"
+  ⍡(Op‼+< ⍩°$"_ if acc < _"
+  | Op‼+> ⍩°$"_ if acc > _"
+  | +⋕
+  )
+| ⍩°$"acc = _ - acc_"
+  ⍡(Op‼˜-< ⊙⍩°$" if acc < _"
+  | Op‼˜-> ⊙⍩°$" if acc > _"
+  | ˜-⋕⊙◌
+  )
+)⊙2026
